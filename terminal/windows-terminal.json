@@ -1,0 +1,29 @@
+{
+    "$schema": "https://aka.ms/terminal-profiles-schema",
+    "profiles": {
+        "list": [
+            {
+                "commandline": "node cli/aegisflow.js run",
+                "guid": "{a3987971-1234-4a30-8135-f99099309d74}",
+                "hidden": false,
+                "name": "OmniShell Engine",
+                "tabTitle": "AegisFlow Core",
+                "colorScheme": "One Half Dark",
+                "cursorColor": "#8ED3F1",
+                "fontFace": "Cascadia Code",
+                "icon": "⚡"
+            }
+        ]
+    },
+    "schemes": [],
+    "actions": [
+        {
+            "command": {
+                "action": "splitPane",
+                "split": "auto",
+                "profile": "OmniShell Engine"
+            },
+            "keys": "alt+shift+d"
+        }
+    ]
+}

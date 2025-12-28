@@ -1,0 +1,14 @@
+pipeline:
+  - name: setup
+    shell: powershell
+    command: "Write-Host 'OmniShell Initialized' -ForegroundColor Green"
+
+  - name: analyze
+    shell: python
+    command: "import os; print(f'Detected environment: {os.name}')"
+    depends_on: [setup]
+
+  - name: finalize
+    shell: powershell
+    command: "dir core"
+    depends_on: [analyze]
